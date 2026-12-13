@@ -1,0 +1,9 @@
+StudyFlow - Sistema de apoio e organização
+dos estudos.
+
+Este projeto foi desenvolvido para a 
+avaliação final de Engenharia de Software.
+O sistema tem como objetivo ajudar estudantes 
+a organizar seus estudos,
+consultar materiais, registrar dúvidas e 
+acompanhar atividades.
