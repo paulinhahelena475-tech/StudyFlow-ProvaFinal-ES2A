@@ -7,3 +7,9 @@ O sistema tem como objetivo ajudar estudantes
 a organizar seus estudos,
 consultar materiais, registrar dúvidas e 
 acompanhar atividades.
+
+Usuários do sistema:
+
+Estudante: consulta materiais, registra dúvidas, organiza atividades e acompanha o progresso.
+
+Administrador: cadastra, atualiza e organiza os conteúdos do sistema.
